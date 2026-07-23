@@ -1,0 +1,24 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <OutputPath>..\Libs80\</OutputPath>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>ControlEVS</RootNamespace>
+    <AssemblyName>ControlEVS</AssemblyName>
+    <Title>ST Control EVS</Title>
+    <PackageOutputPath>$(OutputPath)\NuGet</PackageOutputPath>
+    <PackageId>STSPMUC_$(AssemblyName)</PackageId>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Properties\**" />
+    <EmbeddedResource Remove="Properties\**" />
+    <None Remove="Properties\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
+    <PackageReference Include="System.Data.DataSetExtensions" Version="4.5.0" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\BaseComminication\BaseCommunication.csproj" />
+  </ItemGroup>
+</Project>

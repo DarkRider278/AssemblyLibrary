@@ -23,6 +23,18 @@ Project("{2150E333-8FDC-42A3-9474-1A3956D46DE8}") = "Solution Items", "Solution 
 		README.md = README.md
 	EndProjectSection
 EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProtocolOxtel", "ProtocolOxtel\ProtocolOxtel.csproj", "{E17154BB-FF24-A13E-52D4-C9336BF9112F}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "BaseCommunication", "BaseComminication\BaseCommunication.csproj", "{0C981C8B-8457-8624-815E-C9789C3EFBE9}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ProtocolSCTE104", "ProtocolSCTE104\ProtocolSCTE104.csproj", "{F7DDB354-A150-FBC8-25A6-4429647015B4}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "ControlEVS", "ControlEVS\ControlEVS.csproj", "{82E002B2-977D-E413-1B34-21619BB53412}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "OptaReader", "OptaReader\OptaReader.csproj", "{D9352653-0B5B-0F59-8B5C-795241C85B12}"
+EndProject
+Project("{FAE04EC0-301F-11D3-BF4B-00C04F79EFBC}") = "VIZCommunicator", "VIZCommunicator\VIZCommunicator.csproj", "{18FD5ACA-894F-C190-FFAD-3C11BBF241B8}"
+EndProject
 Global
 	GlobalSection(SolutionConfigurationPlatforms) = preSolution
 		Debug|Any CPU = Debug|Any CPU
@@ -57,6 +69,30 @@ Global
 		{6C154E71-F3C0-49FA-9A76-B36734C95A73}.Debug|Any CPU.Build.0 = Debug|Any CPU
 		{6C154E71-F3C0-49FA-9A76-B36734C95A73}.Release|Any CPU.ActiveCfg = Release|Any CPU
 		{6C154E71-F3C0-49FA-9A76-B36734C95A73}.Release|Any CPU.Build.0 = Release|Any CPU
+		{E17154BB-FF24-A13E-52D4-C9336BF9112F}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{E17154BB-FF24-A13E-52D4-C9336BF9112F}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{E17154BB-FF24-A13E-52D4-C9336BF9112F}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{E17154BB-FF24-A13E-52D4-C9336BF9112F}.Release|Any CPU.Build.0 = Release|Any CPU
+		{0C981C8B-8457-8624-815E-C9789C3EFBE9}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{0C981C8B-8457-8624-815E-C9789C3EFBE9}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{0C981C8B-8457-8624-815E-C9789C3EFBE9}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{0C981C8B-8457-8624-815E-C9789C3EFBE9}.Release|Any CPU.Build.0 = Release|Any CPU
+		{F7DDB354-A150-FBC8-25A6-4429647015B4}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{F7DDB354-A150-FBC8-25A6-4429647015B4}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{F7DDB354-A150-FBC8-25A6-4429647015B4}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{F7DDB354-A150-FBC8-25A6-4429647015B4}.Release|Any CPU.Build.0 = Release|Any CPU
+		{82E002B2-977D-E413-1B34-21619BB53412}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{82E002B2-977D-E413-1B34-21619BB53412}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{82E002B2-977D-E413-1B34-21619BB53412}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{82E002B2-977D-E413-1B34-21619BB53412}.Release|Any CPU.Build.0 = Release|Any CPU
+		{D9352653-0B5B-0F59-8B5C-795241C85B12}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{D9352653-0B5B-0F59-8B5C-795241C85B12}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{D9352653-0B5B-0F59-8B5C-795241C85B12}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{D9352653-0B5B-0F59-8B5C-795241C85B12}.Release|Any CPU.Build.0 = Release|Any CPU
+		{18FD5ACA-894F-C190-FFAD-3C11BBF241B8}.Debug|Any CPU.ActiveCfg = Debug|Any CPU
+		{18FD5ACA-894F-C190-FFAD-3C11BBF241B8}.Debug|Any CPU.Build.0 = Debug|Any CPU
+		{18FD5ACA-894F-C190-FFAD-3C11BBF241B8}.Release|Any CPU.ActiveCfg = Release|Any CPU
+		{18FD5ACA-894F-C190-FFAD-3C11BBF241B8}.Release|Any CPU.Build.0 = Release|Any CPU
 	EndGlobalSection
 	GlobalSection(SolutionProperties) = preSolution
 		HideSolutionNode = FALSE
