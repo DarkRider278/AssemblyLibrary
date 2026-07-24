@@ -1,14 +1,17 @@
 ﻿using System;
+using System.Drawing;
 using System.IO;
 using System.Windows.Controls;
 using System.Windows.Media.Imaging;
+using Image = System.Windows.Controls.Image;
 
 namespace GUIObj.Controls
 {
-	/// <summary>
-	/// Interaction logic for PicSelector.xaml
-	/// </summary>
-	public partial class PicSelector
+    /// <summary>
+    /// Interaction logic for PicSelector.xaml
+    /// </summary>
+    [ToolboxBitmap(typeof(PicSelector))]
+    public partial class PicSelector
 	{
 	    private string _path;
         private readonly char[] _sepchar = new char[1];

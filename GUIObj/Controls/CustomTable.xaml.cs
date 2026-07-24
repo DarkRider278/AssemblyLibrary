@@ -9,14 +9,19 @@
 
 using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Media;
 using GUIObj.Structs;
 using HelpUtility.DataTypes;
 using log4net;
+using Brushes = System.Windows.Media.Brushes;
+using Color = System.Windows.Media.Color;
+using Point = System.Windows.Point;
 
 [assembly: log4net.Config.XmlConfigurator(ConfigFile = "logconfig.xml", Watch = true)]
+
 
 namespace GUIObj.Controls
 {
@@ -333,6 +338,7 @@ namespace GUIObj.Controls
     /// <summary>
     /// Interaktionslogik für UserControl1.xaml
     /// </summary>
+    [ToolboxBitmap(typeof(CustomTable))]
     public partial class CustomTable
     {
         /// <summary>

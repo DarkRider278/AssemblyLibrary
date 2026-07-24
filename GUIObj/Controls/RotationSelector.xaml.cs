@@ -1,11 +1,13 @@
-﻿using System.Windows;
+﻿using System.Drawing;
+using System.Windows;
 
 namespace GUIObj.Controls
 {
-	/// <summary>
-	/// Interaction logic for player_rot_sel.xaml
-	/// </summary>
-	public partial class RotationSelector
+    /// <summary>
+    /// Interaction logic for player_rot_sel.xaml
+    /// </summary>
+    [ToolboxBitmap(typeof(RotationSelector))]
+    public partial class RotationSelector
 	{
 		public RotationSelector()
 		{

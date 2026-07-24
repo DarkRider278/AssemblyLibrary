@@ -1,0 +1,33 @@
+﻿<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>AssemblyLibrary</id>
+    <version>1.1.0</version>
+    <title>Assembly Library</title>
+    <authors>DarkRider278</authors>
+    <owners></owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <readme>README.md</readme>
+	<license type="file">LICENSE</license>
+	<licenseUrl>https://aka.ms/deprecateLicenseUrl</licenseUrl>
+    <projectUrl>https://github.com/DarkRider278/AssemblyLibrary</projectUrl>
+    <description>Helpful Functions and Controls</description>
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0">
+        <dependency id="Microsoft.CSharp" version="4.7.0" />
+        <dependency id="log4net" version="3.3.2" />
+        <dependency id="SoftFluent.Windows_net8" version="2.0.0" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="log4net" version="3.3.2" />
+        <dependency id="Microsoft.CSharp" version="4.7.0" />
+      </group>
+    </dependencies>
+	<frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App" />
+      </group>
+    </frameworkReferences>
+
+  </metadata>
+</package>

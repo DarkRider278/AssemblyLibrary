@@ -9,6 +9,7 @@
 
 using System;
 using System.Collections.Generic;
+using System.Drawing;
 using System.IO;
 using System.Linq;
 using System.Windows;
@@ -129,6 +130,7 @@ namespace GUIObj.Controls
     /// <summary>
     /// Interaktionslogik für DataBar.xaml
     /// </summary>
+    [ToolboxBitmap(typeof(DataBar))]
     public partial class DataBar
     {
         /// <summary>
