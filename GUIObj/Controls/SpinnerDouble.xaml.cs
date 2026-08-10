@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Globalization;
 using System.Windows;
 using System.Windows.Controls;
@@ -9,6 +10,8 @@ namespace GUIObj.Controls
     /// <summary>
     /// Interaction logic for SpinnerInt.xaml
     /// </summary>
+    [ToolboxBitmap(typeof(SpinnerDouble))]
+                                                  
     public partial class SpinnerDouble : UserControl
     {
         private double _value;

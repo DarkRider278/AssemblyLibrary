@@ -1,0 +1,14 @@
+<Project>
+  <PropertyGroup>
+    <VersionPrefix>1.2026.8.10</VersionPrefix>
+    <Company></Company>
+    <Authors>DarkRider278</Authors>
+    <Copyright>Copyright © 2012-2026</Copyright>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <UseCommonOutputDirectory>false</UseCommonOutputDirectory>
+  </PropertyGroup>
+  <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
+    <Exec Command="d:\SDK\AssemblyUpdater\AssemblyInfoUtil.exe -date:1 $(ProjectDir)Directory.Build.props" IgnoreExitCode="true"/>
+  </Target>
+</Project>

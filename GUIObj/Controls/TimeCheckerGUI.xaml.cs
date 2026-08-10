@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows;
 using HelpUtility;
 using log4net;
@@ -8,6 +9,7 @@ namespace GUIObj.Controls
     /// <summary>
     /// Interaction logic for TimeCheckerGUI.xaml
     /// </summary>
+    [ToolboxBitmap(typeof(TimeCheckerGui))]
     public partial class TimeCheckerGui
     {
         private static readonly ILog Log = LogManager.GetLogger("GUIObj");

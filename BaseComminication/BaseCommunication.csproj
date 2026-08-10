@@ -1,0 +1,28 @@
+<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>BaseCommunication</RootNamespace>
+    <AssemblyName>BaseCommunication</AssemblyName>
+  </PropertyGroup>
+  <PropertyGroup>
+    <AssemblyTitle>ST Base Communication</AssemblyTitle>
+    <Description>TCP + Serial Base Class</Description>
+    <Product>BaseComminucation</Product>
+    <UseCommonOutputDirectory>false</UseCommonOutputDirectory>
+    <AppendTargetFrameworkToOutputPath>false</AppendTargetFrameworkToOutputPath>
+    <AppendRuntimeIdentifierToOutputPath>false</AppendRuntimeIdentifierToOutputPath>
+    <OutputPath>..\Libs80\</OutputPath>
+    <PackageId>STSPMUC_$(AssemblyName)</PackageId>
+    <Title>ST Base Communication</Title>
+    <PackageOutputPath>$(OutputPath)\NuGet</PackageOutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <Compile Remove="Properties\**" />
+    <EmbeddedResource Remove="Properties\**" />
+    <None Remove="Properties\**" />
+  </ItemGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Utilitis\HelpUtility.csproj" />
+  </ItemGroup>
+</Project>

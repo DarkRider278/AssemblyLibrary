@@ -5,12 +5,12 @@ using System.Runtime.InteropServices;
 // Allgemeine Informationen über eine Assembly werden über die folgenden 
 // Attribute gesteuert. Ändern Sie diese Attributwerte, um die Informationen zu ändern,
 // die mit einer Assembly verknüpft sind.
-[assembly: AssemblyTitle("ST TCP Server Plugin")]
+[assembly: AssemblyTitle("TCP Server Plugin")]
 [assembly: AssemblyDescription("Simple TCP Server")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("ST Sportservice GmbH")]
+[assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("TCP Server Plugin")]
-[assembly: AssemblyCopyright("Copyright © ST Sportservice GmbH 2013-2022")]
+[assembly: AssemblyCopyright("Copyright © 2013-2022")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

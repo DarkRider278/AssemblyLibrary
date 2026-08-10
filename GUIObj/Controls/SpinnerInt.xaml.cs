@@ -1,4 +1,5 @@
 ﻿using System;
+using System.Drawing;
 using System.Windows;
 using System.Windows.Controls;
 using System.Windows.Input;
@@ -9,6 +10,7 @@ namespace GUIObj.Controls
     /// <summary>
     /// Interaction logic for SpinnerInt.xaml
     /// </summary>
+    [ToolboxBitmap(typeof(SpinnerInt))]
     public partial class SpinnerInt : UserControl
     {
         private int _value;

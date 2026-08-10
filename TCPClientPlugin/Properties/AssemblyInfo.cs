@@ -5,12 +5,12 @@ using System.Runtime.InteropServices;
 // General Information about an assembly is controlled through the following
 // set of attributes. Change these attribute values to modify the information
 // associated with an assembly.
-[assembly: AssemblyTitle("ST TCP Client Plugin")]
+[assembly: AssemblyTitle("TCP Client Plugin")]
 [assembly: AssemblyDescription("Default TCP Client")]
 [assembly: AssemblyConfiguration("")]
-[assembly: AssemblyCompany("ST Sportservice GmbH")]
+[assembly: AssemblyCompany("")]
 [assembly: AssemblyProduct("TCPClientPlugin")]
-[assembly: AssemblyCopyright("Copyright © ST Sportservice GmbH 2022")]
+[assembly: AssemblyCopyright("Copyright © 2022")]
 [assembly: AssemblyTrademark("")]
 [assembly: AssemblyCulture("")]
 

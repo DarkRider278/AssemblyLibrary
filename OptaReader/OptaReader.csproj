@@ -1,0 +1,21 @@
+﻿<Project Sdk="Microsoft.NET.Sdk">
+  <PropertyGroup>
+    <TargetFramework>net8.0-windows</TargetFramework>
+    <OutputType>Library</OutputType>
+    <RootNamespace>OptaReader</RootNamespace>
+    <AssemblyName>OptaReader</AssemblyName>
+    <GenerateAssemblyInfo>false</GenerateAssemblyInfo>
+    <!--UseWindowsForms>true</UseWindowsForms>
+    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets-->
+    <OutputPath>..\Libs80\</OutputPath>
+  </PropertyGroup>
+  <ItemGroup>
+    <ProjectReference Include="..\Utilitis\HelpUtility.csproj" />
+  </ItemGroup>
+  <PropertyGroup>
+    <PackageId>STSPMUC_$(AssemblyName)</PackageId>
+    <Title>Opta Reader</Title>
+    <Description>Reader for Opta Data</Description>
+    <PackageOutputPath>$(OutputPath)\NuGet</PackageOutputPath>
+  </PropertyGroup>
+</Project>
