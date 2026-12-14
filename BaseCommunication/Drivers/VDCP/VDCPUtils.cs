@@ -34,7 +34,7 @@ namespace BaseCommunication.Drivers.VDCP
             {
                 byte idLen = data.Length > 0 ? data[0] : (byte) 0;
                 nextDataStartIndex = data.Length > idLen + 1 ? idLen + 1 : -1;
-                return data.Length >= idLen ? Encoding.ASCII.GetString(data, 1, idLen) : String.Empty;
+                return data.Length >= idLen + 1 ? Encoding.ASCII.GetString(data, 1, idLen) : String.Empty;
             }
         }
 

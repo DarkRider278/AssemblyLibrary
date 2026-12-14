@@ -1,0 +1,30 @@
+name: build
+
+on:
+  push:
+    branches: [main]
+  pull_request:
+    branches: [main]
+
+jobs:
+  build:
+    runs-on: windows-latest
+    steps:
+      - uses: actions/checkout@v4
+
+      - uses: actions/setup-dotnet@v4
+        with:
+          dotnet-version: 8.0.x
+
+      - name: Set version (date based)
+        shell: pwsh
+        run: ./build/Update-Version.ps1
+
+      - name: Restore
+        run: dotnet restore AssemblyLibrary_GitHubVersion.sln
+
+      - name: Build
+        run: dotnet build AssemblyLibrary_GitHubVersion.sln -c Release --no-restore
+
+      - name: Test
+        run: dotnet test AssemblyLibrary.Tests\AssemblyLibrary.Tests.csproj -c Release --no-build

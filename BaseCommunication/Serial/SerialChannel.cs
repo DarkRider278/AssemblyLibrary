@@ -222,7 +222,10 @@ namespace BaseCommunication.Serial
                         //Debug.WriteLine("SerialChannel.Read - timeout is there");
                         return new byte[0];
                     }
-                    Thread.Sleep(1);
+                    Thread.Sleep(1); // Alternative: Wait-Handle, das beim Empfang von Daten gesetzt wird, statt 1-ms-Polling
+                    // (Feld: private readonly AutoResetEvent _rxEvent = new AutoResetEvent(false); im Empfangs-Handler _rxEvent.Set() aufrufen)
+                    // int remaining = timeIn - Environment.TickCount;
+                    // if (remaining > 0) _rxEvent.WaitOne(remaining);
                 }
             }
 

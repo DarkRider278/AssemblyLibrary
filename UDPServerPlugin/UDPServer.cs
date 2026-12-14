@@ -16,7 +16,7 @@ using System.Text;
 using System.Threading;
 using log4net;
 
-namespace UDPServerPugin
+namespace UDPServerPlugin
 {
     public class UdpServer : IDisposable
     {
@@ -138,7 +138,9 @@ namespace UDPServerPugin
                     }
                     else
                     {
-                        Thread.Sleep(500);
+                        Thread.Sleep(500); // Alternative: async ReceiveAsync statt Polling (ersetzt die Available-Abfrage und das Sleep)
+                        // var result = await _listener.ReceiveAsync(token);
+                        // ReceiveMsg(this, ByteArrayToString(result.Buffer), result.RemoteEndPoint.Address.ToString());
                     }
                 }
 

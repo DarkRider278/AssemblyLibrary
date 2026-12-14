@@ -234,7 +234,9 @@ namespace TcpServerPlugin
         public void StopClient()
         {
             Dispose();
-            Thread.Sleep(40);
+            Thread.Sleep(40); // Alternative: auf Ende des Worker-Threads warten statt feste Wartezeit
+            // (nicht aus dem Worker selbst aufrufen, sonst Deadlock)
+            // if (_worker != null && _worker != Thread.CurrentThread) _worker.Join(1000);
         }
 
         /// <summary>
@@ -308,7 +310,9 @@ namespace TcpServerPlugin
             {
                 while (_wrunning)
                 {
-                    Thread.Sleep(1000);
+                    Thread.Sleep(1000); // Alternative: ein Wait-Handle statt Sleep, StopClient/Dispose setzt es und der Thread endet sofort
+                    // (Feld: private readonly ManualResetEventSlim _stopEvent = new ManualResetEventSlim(false);)
+                    // if (_stopEvent.Wait(1000)) break;
                     TimeSpan d = DateTime.Now.Subtract(_lastTime);
                     if (d.TotalSeconds > (_master.InactiveTime + 1))
                     {
@@ -386,7 +390,9 @@ namespace TcpServerPlugin
                     }
                     else
                     {
-                        Thread.Sleep(20);
+                        Thread.Sleep(20); // Alternative: async ReadAsync statt DataAvailable-Polling
+                        // int received = await _networkStream.ReadAsync(_data, 0, _data.Length, token);
+                        // if (received == 0) break; // Verbindung vom Partner geschlossen
                     }
                 }
 

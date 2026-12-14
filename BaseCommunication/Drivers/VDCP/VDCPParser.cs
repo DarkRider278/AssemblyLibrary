@@ -461,7 +461,9 @@ namespace BaseCommunication.Drivers.VDCP
 
             if (_channel == null)
             {
-                Thread.Sleep(200);
+                Thread.Sleep(200); // Alternative: warten bis ein Channel gesetzt wird (Event im Channel-Setter mit _channelSet.Set() setzen)
+                // (Feld: private readonly ManualResetEventSlim _channelSet = new ManualResetEventSlim(false);)
+                // _channelSet.Wait(200);
             }
             else
             {
@@ -747,7 +749,8 @@ namespace BaseCommunication.Drivers.VDCP
                 else
                 {
                     if (ReadSleepTime>0)
-                        Thread.Sleep(ReadSleepTime);
+                        Thread.Sleep(ReadSleepTime); // Alternative: auf Daten warten statt pollen, dann beendet Deactivate schneller
+                        // _dataAvailable.Wait(ReadSleepTime); (Feld: ManualResetEventSlim, wird vom Channel beim Empfang gesetzt und beim Beenden)
                 }
             }
         }

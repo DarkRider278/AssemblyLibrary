@@ -113,7 +113,12 @@ namespace HelpUtility
                 throw new ArgumentException("Time code array has to be 4 bytes long.");
             }
 
-            byte f = BCDToDec(timeCodeData[0]);
+            bool oddField = _framesPerSecond > 30 && (timeCodeData[0] & 0x80) != 0;
+            int f = BCDToDec((byte) (timeCodeData[0] & 0x7F));
+            if (_framesPerSecond > 30)
+            {
+                f = f * 2 + (oddField ? 1 : 0);
+            }
             // we mask seconds and also hours because it could be possible both
             byte s = BCDToDec((byte) (timeCodeData[1] & 0x7F)); // mask out 0x80 (= odd field identificator)
             byte m = BCDToDec(timeCodeData[2]);

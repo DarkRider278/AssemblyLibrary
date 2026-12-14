@@ -193,7 +193,8 @@ namespace TcpServerPlugin
         public void StopClient()
         {
             _wrunning = false;
-            Thread.Sleep(700);
+            Thread.Sleep(700); // Alternative: auf Ende des Worker-Threads warten statt feste Wartezeit
+            // if (_worker != null && _worker != Thread.CurrentThread) _worker.Join(1000);
         }
 
         /// <summary>
@@ -214,7 +215,9 @@ namespace TcpServerPlugin
                     }
                     else
                     {
-                        Thread.Sleep(500);
+                        Thread.Sleep(500); // Alternative: async ReadAsync statt DataAvailable-Polling
+                        // int received = await _networkStream.ReadAsync(_data, 0, _data.Length, token);
+                        // if (received == 0) break; // Verbindung vom Partner geschlossen
                     }
                 }
 

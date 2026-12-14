@@ -5,14 +5,8 @@
     <OutputType>Library</OutputType>
     <RootNamespace>ControlEVS</RootNamespace>
     <AssemblyName>ControlEVS</AssemblyName>
-    <Title>Control EVS</Title>
-    <PackageOutputPath>$(OutputPath)\NuGet</PackageOutputPath>
-    <PackageId>STSPMUC_$(AssemblyName)</PackageId>
   </PropertyGroup>
   <ItemGroup>
-    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
-  </ItemGroup>
-  <ItemGroup>
-    <ProjectReference Include="..\BaseComminication\BaseCommunication.csproj" />
+    <ProjectReference Include="..\BaseCommunication\BaseCommunication.csproj" />
   </ItemGroup>
 </Project>

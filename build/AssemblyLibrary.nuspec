@@ -1,0 +1,65 @@
+<?xml version="1.0" encoding="utf-8"?>
+<package xmlns="http://schemas.microsoft.com/packaging/2013/05/nuspec.xsd">
+  <metadata>
+    <id>AssemblyLibrary</id>
+    <version>1.1.3</version>
+    <title>Assembly Library</title>
+    <authors>DarkRider278</authors>
+    <owners></owners>
+    <requireLicenseAcceptance>false</requireLicenseAcceptance>
+    <license type="file">LICENSE</license>
+    <readme>README.md</readme>
+    <projectUrl>https://github.com/DarkRider278/AssemblyLibrary</projectUrl>
+    <description>Helpful Functions and Controls</description>
+    <dependencies>
+      <group targetFramework="net8.0-windows7.0">
+        <dependency id="Microsoft.CSharp" version="4.7.0" />
+        <dependency id="log4net" version="3.3.2" />
+        <dependency id="SoftFluent.Windows_net8" version="2.0.0" />
+      </group>
+      <group targetFramework="net8.0">
+        <dependency id="log4net" version="3.3.2" />
+        <dependency id="Microsoft.CSharp" version="4.7.0" />
+      </group>
+    </dependencies>
+    <frameworkReferences>
+      <group targetFramework="net8.0-windows7.0">
+        <frameworkReference name="Microsoft.WindowsDesktop.App" />
+      </group>
+    </frameworkReferences>
+  </metadata>
+  <files>
+    <file src="LICENSE" target="LICENSE" />
+    <file src="README.md" target="README.md" />
+    <file src="VisualStudioToolsManifest.xml" target="tools\VisualStudioToolsManifest.xml" />
+
+    <!-- net8.0 (ohne GUIObj) -->
+    <file src="Libs80\BaseCommunication.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\ControlEVS.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\CPLoader.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\HelpUtility.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\OptaReader.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\ProtocolOxtel.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\ProtocolSCTE104.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\TCPClientPlugin.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\TCPServerPlugin.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\UDPClientPlugin.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\UDPServerPlugin.*" target="lib\net8.0" exclude="**\*.deps.json" />
+    <file src="Libs80\VIZCommunicator.*" target="lib\net8.0" exclude="**\*.deps.json" />
+
+    <!-- net8.0-windows7.0 (mit GUIObj) -->
+    <file src="Libs80\BaseCommunication.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\ControlEVS.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\CPLoader.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\GUIObj.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\HelpUtility.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\OptaReader.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\ProtocolOxtel.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\ProtocolSCTE104.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\TCPClientPlugin.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\TCPServerPlugin.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\UDPClientPlugin.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\UDPServerPlugin.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+    <file src="Libs80\VIZCommunicator.*" target="lib\net8.0-windows7.0" exclude="**\*.deps.json" />
+  </files>
+</package>

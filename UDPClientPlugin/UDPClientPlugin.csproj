@@ -7,27 +7,8 @@
   <PropertyGroup>
     <OutputPath>..\Libs80\</OutputPath>
     <TargetFramework>net8.0</TargetFramework>
-    <PackageId>AL_$(AssemblyName)</PackageId>
-    <Title>UDPClientPlugin</Title>
-    <PackageOutputPath>$(OutputPath)\NuGet</PackageOutputPath>  
   </PropertyGroup>
   <ItemGroup>
-    <Compile Remove="Properties\**" />
-    <EmbeddedResource Remove="Properties\**" />
-    <None Remove="Properties\**" />
-  </ItemGroup>
-  <ItemGroup>
     <PackageReference Include="log4net" Version="3.3.2" />
-    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="..\README.md">
-      <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
-    </None>
-    <None Include="..\LICENSE">
-      <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
-    </None>
   </ItemGroup>
 </Project>

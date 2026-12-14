@@ -217,7 +217,8 @@ namespace BaseCommunication.Drivers.VDCP
             {
                 int startPos = buffer.Count;
 
-                Thread.Sleep(50); // the device need a time
+                Thread.Sleep(50); // the device need a time (bewusstes Timing)
+                // Alternative in einer async-Methode: await Task.Delay(50);
                 result = SendCommand(nextCommand, new byte[] { }, NoCheck);
                 buffer.AddRange(result);
                 buffer.RemoveRange(startPos, 2);

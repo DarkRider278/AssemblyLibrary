@@ -9,6 +9,6 @@
     <UseCommonOutputDirectory>false</UseCommonOutputDirectory>
   </PropertyGroup>
   <Target Name="PreBuild" BeforeTargets="PreBuildEvent">
-    <Exec Command="d:\SDK\AssemblyUpdater\AssemblyInfoUtil.exe -date:1 $(ProjectDir)Directory.Build.props" IgnoreExitCode="true"/>
+    <Exec Condition="Exists('d:\SDK\AssemblyUpdater\AssemblyInfoUtil.exe')" Command="d:\SDK\AssemblyUpdater\AssemblyInfoUtil.exe -date:1 $(ProjectDir)Directory.Build.props" IgnoreExitCode="true"/>
   </Target>
 </Project>

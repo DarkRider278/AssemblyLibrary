@@ -6,16 +6,8 @@
     <AssemblyName>GUIObj</AssemblyName>
     <ExpressionBlendVersion>5.0.40218.0</ExpressionBlendVersion>
     <UseWindowsForms>true</UseWindowsForms>
-    <UseWPF>true</UseWPF>
-    <ImportWindowsDesktopTargets>true</ImportWindowsDesktopTargets>   
     <OutputPath>..\Libs80\</OutputPath>
   </PropertyGroup>
-  <ItemGroup>
-    <Compile Remove="Properties\**" />
-    <EmbeddedResource Remove="Properties\**" />
-    <None Remove="Properties\**" />
-    <Page Remove="Properties\**" />
-  </ItemGroup>
   <ItemGroup>
     <None Remove="TBIcons\GUIObj.Controls.CustomTable.bmp" />
     <None Remove="TBIcons\GUIObj.Controls.DataBar.bmp" />
@@ -28,9 +20,6 @@
     <None Remove="TBIcons\GUIObj.Controls.TimeLineControl.bmp" />
   </ItemGroup>
   <ItemGroup>
-    <AppDesigner Include="Properties\" />
-  </ItemGroup>
-  <ItemGroup>
     <EmbeddedResource Include="TBIcons\GUIObj.Controls.CustomTable.bmp" />
     <EmbeddedResource Include="TBIcons\GUIObj.Controls.DataBar.bmp" />
     <EmbeddedResource Include="TBIcons\GUIObj.Controls.ElementPreview.bmp" />
@@ -40,16 +29,6 @@
     <EmbeddedResource Include="TBIcons\GUIObj.Controls.SpinnerInt.bmp" />
     <EmbeddedResource Include="TBIcons\GUIObj.Controls.TimeCheckerGui.bmp" />
     <EmbeddedResource Include="TBIcons\GUIObj.Controls.TimeLineControl.bmp" />
-  </ItemGroup>
-  <ItemGroup>
-    <None Include="..\README.md">
-      <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
-    </None>
-    <None Include="..\LICENSE">
-      <Pack>True</Pack>
-      <PackagePath>\</PackagePath>
-    </None>
   </ItemGroup>
   <ItemGroup>
     <Resource Include="Res\Styles_Button\btn_down.png" />
@@ -64,22 +43,9 @@
   </ItemGroup>
   <ItemGroup>
     <PackageReference Include="log4net" Version="3.3.2" />
-    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
     <PackageReference Include="SoftFluent.Windows_net8" Version="2.0.0" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\Utilitis\HelpUtility.csproj" />
+    <ProjectReference Include="..\HelpUtility\HelpUtility.csproj" />
   </ItemGroup>
-  <PropertyGroup>
-    <PackageId>AL_$(AssemblyName)</PackageId>
-    <Title>GUIObj</Title>
-    <Description>Custom WPF GUI Controls</Description>
-    <PackageOutputPath>$(OutputPath)\NuGet</PackageOutputPath>
-    
-    <PackageReadmeFile>README.md</PackageReadmeFile>
-    
-    <PackageLicenseFile>LICENSE</PackageLicenseFile>
-    
-    <Copyright>2012-2026</Copyright>
-  </PropertyGroup>
 </Project>

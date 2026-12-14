@@ -6,23 +6,12 @@
     <OutputPath>..\Libs80\</OutputPath>
   </PropertyGroup>
   <ItemGroup>
-    <Compile Remove="Properties\**" />
-    <EmbeddedResource Remove="Properties\**" />
-    <None Remove="Properties\**" />
-  </ItemGroup>
-  <ItemGroup>
     <PackageReference Include="log4net" Version="3.3.2" />
-    <PackageReference Include="Microsoft.CSharp" Version="4.7.0" />
   </ItemGroup>
   <ItemGroup>
-    <ProjectReference Include="..\BaseComminication\BaseCommunication.csproj" />
+    <ProjectReference Include="..\BaseCommunication\BaseCommunication.csproj" />
   </ItemGroup>
-  <PropertyGroup />
   <PropertyGroup>
     <TargetFramework>net8.0</TargetFramework>
-    <PackageId>STSPMUC_$(AssemblyName)</PackageId>
-    <Title>ST Protocol SCTE104</Title>
-    <Description>SCTE104 Protocol Implementation</Description>
-    <PackageOutputPath>$(OutputPath)\NuGet</PackageOutputPath>
   </PropertyGroup>
 </Project>

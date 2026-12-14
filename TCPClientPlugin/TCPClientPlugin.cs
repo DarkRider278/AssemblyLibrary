@@ -404,7 +404,9 @@ namespace TCPClientPlugin
                     }
                     else
                     {
-                        Thread.Sleep(20);
+                        Thread.Sleep(20); // Alternative: async ReadAsync statt DataAvailable-Polling (ersetzt die ganze if/else-Abfrage)
+                        // int received = await _networkStream.ReadAsync(_data, 0, _data.Length, token);
+                        // if (received == 0) break; // Verbindung vom Partner geschlossen
                     }
                 }
 

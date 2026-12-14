@@ -2,6 +2,7 @@
 using System.Threading;
 using BaseCommunication;
 using BaseCommunication.Drivers;
+using BaseCommunication.Drivers.Sony;
 using BaseCommunication.Serial;
 using BaseCommunication.Summators;
 
@@ -81,7 +82,13 @@ namespace ControlEVS
         {
             
             _driver.Shuttle(jog);
-            Thread.Sleep(80);
+            Thread.Sleep(80); // Bewusstes Timing (Shuttle - warten - Stop). Alternative: async-Variante
+            // public async Task JogAsync(int jog)
+            // {
+            //     _driver.Shuttle(jog);
+            //     await Task.Delay(80);
+            //     _driver.Stop();
+            // }
             _driver.Stop();
         }
 
