@@ -28,3 +28,29 @@ jobs:
 
       - name: Test
         run: dotnet test AssemblyLibrary.Tests\AssemblyLibrary.Tests.csproj -c Release --no-build
+
+      - name: Upload DLLs
+        uses: actions/upload-artifact@v4
+        with:
+          name: AssemblyLibrary-Libs80
+          path: Libs80/
+          if-no-files-found: error
+
+      - uses: NuGet/setup-nuget@v2
+
+      - name: Pack NuGet package (published version + 1)
+        shell: pwsh
+        run: |
+          $index = Invoke-RestMethod https://api.nuget.org/v3-flatcontainer/assemblylibrary/index.json
+          $latest = $index.versions | Where-Object { $_ -notmatch '-' } | ForEach-Object { [version]$_ } | Sort-Object | Select-Object -Last 1
+          $next = '{0}.{1}.{2}' -f $latest.Major, $latest.Minor, ($latest.Build + 1)
+          Write-Host "Published: $latest -> package version: $next"
+          nuget pack build/AssemblyLibrary.nuspec -BasePath . -Version $next -OutputDirectory nupkg
+          if ($LASTEXITCODE -ne 0) { exit $LASTEXITCODE }
+
+      - name: Upload NuGet package
+        uses: actions/upload-artifact@v4
+        with:
+          name: AssemblyLibrary-nupkg
+          path: nupkg/*.nupkg
+          if-no-files-found: error
